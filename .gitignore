@@ -1,0 +1,41 @@
+# Generated outputs — download from Zenodo instead
+data/
+models/
+results/
+ray/
+wandb/
+
+# Binary model/data files
+*.pkl
+*.pth
+*.h5
+
+# Generated figures and reports
+*.png
+*.pdf
+*.svg
+*.jpg
+*.jpeg
+
+# Spreadsheets and office files
+*.docx
+*.doc
+*.pptx
+*.ppt
+*.xlsx
+*.xls
+
+# Logs and per-run outputs
+*.log
+*.csv
+*.txt
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Tools
+.vscode/
+.DS_Store
+.dvc/

@@ -1,0 +1,41 @@
+[project]
+name = "explain-frt-snbs"
+version = "0.1.0"
+description = "Assessing Explanations of GNNs for Dynamic Stability Assessment of Power Grids"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "torch==2.8.0",
+    "torchvision==0.23.0",
+    "torchaudio==2.8.0",
+    "torch-geometric>=2.7.0",
+    "torchmetrics>=1.8.2",
+    "h5py>=3.15.1",
+    "pandas>=2.3.3",
+    "numpy>=2.4.0",
+    "matplotlib>=3.10.8",
+    "networkx>=3.6.1",
+    "graphviz>=0.21",
+    "scikit-learn>=1.8.0",
+    "pyyaml>=6.0.3",
+    "pandapower>=3.3.0",
+    "captum>=0.7.0",
+    "ipykernel>=7.1.0",
+    "seaborn>=0.13.2",
+    "typer>=0.12.3",
+]
+
+[project.optional-dependencies]
+# Required only for non-graph model explanations (GBT SHAP, Fig 4)
+shap = [
+    "shap>=0.45.0",
+]
+# Required only for experiment tracking via Weights & Biases
+wandb = [
+    "wandb>=0.24.0",
+]
+# Install all optional extras
+all = [
+    "shap>=0.45.0",
+    "wandb>=0.24.0",
+]
